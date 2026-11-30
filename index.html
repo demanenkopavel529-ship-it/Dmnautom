@@ -1,0 +1,1316 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>АНТИКОР МИНСК — Профессиональный антикор в Минске за 2 суток</title>
+    <meta name="description" content="Профессиональная антикоррозийная обработка автомобилей в Минске строго по технологии за 2 суток. Мойка, сушка, разбор, скрытые полости, фотоотчет и выдача на подъемнике.">
+
+    <!-- Google Fonts: Inter & Manrope -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Manrope', 'Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        abyss: '#0A101D',
+                        slateCard: '#111A2E',
+                        slateElevated: '#17233D',
+                        ice: '#60A5FA',
+                        iceSoft: '#93C5FD',
+                        brass: '#D99B26',
+                        brassBright: '#EAB338',
+                        inkLight: '#F1F5F9',
+                        inkMuted: '#94A3B8',
+                        steelLine: '#24324D',
+                    },
+                    boxShadow: {
+                        'slate': '0 16px 36px -14px rgba(2, 6, 15, 0.75)',
+                        'brass': '0 12px 26px -8px rgba(217, 155, 38, 0.30)',
+                        'ice': '0 12px 26px -8px rgba(96, 165, 250, 0.22)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #0A101D;
+            color: #F1F5F9;
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, .font-heading {
+            font-family: 'Manrope', 'Inter', sans-serif;
+        }
+
+        /* Строгий темно-синий фон с минимальным градиентным акцентом */
+        .disciplined-surface {
+            background-color: #0A101D;
+            background-image:
+                radial-gradient(circle at 15% 15%, rgba(96, 165, 250, 0.08), transparent 42%),
+                radial-gradient(circle at 85% 20%, rgba(217, 155, 38, 0.07), transparent 38%),
+                linear-gradient(to right, rgba(148, 163, 184, 0.035) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(148, 163, 184, 0.035) 1px, transparent 1px);
+            background-size: 100% 100%, 100% 100%, 48px 48px, 48px 48px;
+        }
+
+        /* Строгие карточки */
+        .card-slate {
+            background: #111A2E;
+            border: 1px solid #24324D;
+            box-shadow: 0 16px 36px -14px rgba(2, 6, 15, 0.75);
+        }
+
+        .card-slate-ice {
+            background: #111A2E;
+            border: 1px solid rgba(96, 165, 250, 0.45);
+            box-shadow: 0 16px 36px -14px rgba(2, 6, 15, 0.8);
+        }
+
+        .card-slate-brass {
+            background: linear-gradient(180deg, #142038 0%, #111A2E 100%);
+            border: 1.5px solid rgba(217, 155, 38, 0.65);
+            box-shadow: 0 18px 40px -14px rgba(2, 6, 15, 0.85);
+        }
+
+        /* Скроллбар страницы */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0A101D;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #24324D;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #33466B;
+        }
+
+        /* Компактный горизонтальный скролл для 3 позиций доп. работ */
+        .addons-scroll-track {
+            scrollbar-width: thin;
+            scrollbar-color: rgba(96, 165, 250, 0.4) rgba(10, 16, 29, 0.65);
+            scroll-snap-type: x proximity;
+        }
+        .addons-scroll-track::-webkit-scrollbar {
+            height: 5px;
+        }
+        .addons-scroll-track::-webkit-scrollbar-track {
+            background: rgba(10, 16, 29, 0.65);
+            border-radius: 999px;
+        }
+        .addons-scroll-track::-webkit-scrollbar-thumb {
+            background: rgba(96, 165, 250, 0.4);
+            border-radius: 999px;
+        }
+    </style>
+</head>
+<body class="bg-abyss text-inkLight selection:bg-ice selection:text-abyss overflow-x-hidden">
+
+    <!-- 1. STICKY HEADER -->
+    <header class="sticky top-0 z-50 bg-abyss/90 backdrop-blur-md border-b border-steelLine">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-3">
+            <!-- Brand Logo -->
+            <a href="#" class="flex items-center gap-3 group shrink-0">
+                <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-slateElevated border border-ice/40 text-ice flex items-center justify-center font-heading font-extrabold tracking-tight text-sm sm:text-base transition-colors group-hover:border-ice">
+                    АМ
+                </div>
+                <div class="flex flex-col">
+                    <span class="font-heading font-extrabold tracking-tight text-inkLight text-sm sm:text-lg leading-none">АНТИКОР МИНСК</span>
+                    <span class="text-[10px] sm:text-[11px] text-ice font-bold tracking-wider uppercase mt-1">Технология 2 суток • Минск</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-inkMuted">
+                <a href="#technology" class="hover:text-inkLight transition-colors">Технология 2 суток</a>
+                <a href="#packages" class="hover:text-inkLight transition-colors">Комплексы и допы</a>
+                <a href="#inspection" class="hover:text-inkLight transition-colors">Осмотр на подъемнике</a>
+                <a href="#faq" class="hover:text-inkLight transition-colors">Вопросы</a>
+            </nav>
+
+            <!-- Phone & Primary CTA -->
+            <div class="flex items-center gap-2 sm:gap-3">
+                <a href="tel:+375256999013" class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-inkLight hover:text-ice transition-colors px-2.5 sm:px-3.5 py-2 rounded-xl bg-slateCard hover:bg-slateElevated border border-steelLine">
+                    <svg class="w-4 h-4 text-ice shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                    </svg>
+                    <span class="hidden sm:inline">+375 (25) 699-90-13</span>
+                    <span class="sm:hidden">Позвонить</span>
+                </a>
+                <a href="#booking" onclick="selectService('standard', true)" class="inline-flex items-center justify-center px-4 sm:px-5 py-2.5 text-xs sm:text-sm font-extrabold rounded-xl bg-brass hover:bg-brassBright text-abyss transition-colors shadow-brass">
+                    Записаться
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. HERO SECTION -->
+    <section class="relative disciplined-surface border-b border-steelLine overflow-hidden">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 pt-10 pb-16 sm:pt-16 sm:pb-24 relative z-10">
+            <div class="max-w-4xl">
+                <!-- Status Badge -->
+                <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-slateCard border border-steelLine text-xs sm:text-sm font-bold text-ice mb-6">
+                    <span class="w-2 h-2 rounded-full bg-brass"></span>
+                    <span>Минск • Строго по технологии 2 суток</span>
+                </div>
+
+                <!-- Large Headline -->
+                <h1 class="text-3xl sm:text-5xl lg:text-[52px] font-extrabold tracking-tight text-inkLight leading-[1.12] mb-6">
+                    Профессиональный антикор в Минске — <span class="text-ice">защита кузова на годы</span> без спешки и компромиссов
+                </h1>
+
+                <!-- Rich Description -->
+                <p class="text-base sm:text-lg text-inkMuted leading-relaxed mb-8 max-w-3xl">
+                    Обрабатываем днище, арки, лонжероны, все скрытые полости, дренажи дверей и багажника, капот и подкапотное пространство. Выдерживаем полный технологический цикл за <strong class="text-inkLight">2 суток</strong> с мойкой, глубокой сушкой, обезжириванием, <strong class="text-ice">полным фотоотчетом</strong> и <strong class="text-brass">выдачей автомобиля на подъемнике</strong>.
+                </p>
+
+                <!-- Action Buttons -->
+                <div class="flex flex-col sm:flex-row gap-3.5 mb-12">
+                    <a href="#booking" onclick="selectService('standard', true)" class="inline-flex items-center justify-center px-7 py-4 rounded-2xl bg-brass hover:bg-brassBright text-abyss font-extrabold text-sm sm:text-base transition-colors shadow-brass">
+                        Записаться на антикор
+                        <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                        </svg>
+                    </a>
+                    <a href="#booking" onclick="selectService('inspection', true)" class="inline-flex items-center justify-center px-7 py-4 rounded-2xl bg-slateCard hover:bg-slateElevated border border-steelLine text-inkLight font-bold text-sm sm:text-base transition-colors">
+                        <svg class="w-5 h-5 mr-2 shrink-0 text-ice" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                        Бесплатный осмотр на подъемнике
+                    </a>
+                </div>
+            </div>
+
+            <!-- 4 Feature Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+                <!-- Card 1 -->
+                <div class="card-slate rounded-2xl p-5">
+                    <div class="w-10 h-10 rounded-xl bg-slateElevated border border-steelLine text-ice flex items-center justify-center mb-4">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    </div>
+                    <h3 class="text-base font-extrabold text-inkLight mb-1.5">Цикл строго 2 суток</h3>
+                    <p class="text-xs sm:text-sm text-inkMuted leading-relaxed">
+                        Никакой заливки за пару часов по влажному металлу — кузов проходит полноценную сушку.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="card-slate rounded-2xl p-5">
+                    <div class="w-10 h-10 rounded-xl bg-slateElevated border border-steelLine text-brass flex items-center justify-center mb-4">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                    </div>
+                    <h3 class="text-base font-extrabold text-inkLight mb-1.5">Честный разбор узлов</h3>
+                    <p class="text-xs sm:text-sm text-inkMuted leading-relaxed">
+                        Снимаем защиты и подкрылки, а в расширенном — выхлоп, бампера, бак и расширители арок.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="card-slate rounded-2xl p-5">
+                    <div class="w-10 h-10 rounded-xl bg-slateElevated border border-steelLine text-ice flex items-center justify-center mb-4">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                    </div>
+                    <h3 class="text-base font-extrabold text-inkLight mb-1.5">Полный фотоотчет</h3>
+                    <p class="text-xs sm:text-sm text-inkMuted leading-relaxed">
+                        Фиксируем каждый этап: состояние до мойки, сухой подготовленный металл и готовый слой.
+                    </p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="card-slate rounded-2xl p-5">
+                    <div class="w-10 h-10 rounded-xl bg-slateElevated border border-steelLine text-brass flex items-center justify-center mb-4">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                    </div>
+                    <h3 class="text-base font-extrabold text-inkLight mb-1.5">Выдача на подъемнике</h3>
+                    <p class="text-xs sm:text-sm text-inkMuted leading-relaxed">
+                        При сдаче автомобиля поднимаем его — вы лично проверяете качество обработки снизу.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. TECHNOLOGY SECTION: 4 STEPS IN 2 DAYS -->
+    <section id="technology" class="py-16 sm:py-24 border-b border-steelLine bg-abyss">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="max-w-3xl mb-12 sm:mb-14">
+                <span class="inline-block px-3 py-1 rounded-lg bg-slateCard border border-steelLine text-ice text-xs font-extrabold uppercase tracking-widest">
+                    Технологический цикл
+                </span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-inkLight mt-3">
+                    4 обязательных этапа обработки за 2 суток
+                </h2>
+                <p class="text-sm sm:text-base text-inkMuted mt-3 leading-relaxed">
+                    Главный враг кузова — влага, закрытая под слоем защитного состава. Поэтому мы выдерживаем каждый технологический этап без спешки.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                <!-- Step 1 -->
+                <div class="card-slate rounded-2xl p-6">
+                    <div class="flex items-center justify-between mb-5">
+                        <span class="w-10 h-10 rounded-xl bg-slateElevated border border-ice/40 text-ice font-heading font-extrabold text-base flex items-center justify-center">
+                            1
+                        </span>
+                        <span class="px-2.5 py-1 rounded-md bg-slateElevated text-ice text-[11px] font-bold uppercase tracking-wider">День 1</span>
+                    </div>
+                    <h3 class="text-lg font-extrabold text-inkLight mb-2.5">Разбор и мойка днища</h3>
+                    <p class="text-sm text-inkMuted leading-relaxed">
+                        Снимаем защиты и подкрылки, тщательно вымываем песок, грязь и дорожные реагенты со всех полостей и арок.
+                    </p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="card-slate rounded-2xl p-6">
+                    <div class="flex items-center justify-between mb-5">
+                        <span class="w-10 h-10 rounded-xl bg-slateElevated border border-brass/50 text-brass font-heading font-extrabold text-base flex items-center justify-center">
+                            2
+                        </span>
+                        <span class="px-2.5 py-1 rounded-md bg-slateElevated text-brass text-[11px] font-bold uppercase tracking-wider">День 1–2</span>
+                    </div>
+                    <h3 class="text-lg font-extrabold text-inkLight mb-2.5">Сушка и обезжиривание</h3>
+                    <p class="text-sm text-inkMuted leading-relaxed">
+                        Полностью просушиваем кузов и скрытые полости от остаточной влаги, затем обезжириваем поверхность для надежной адгезии.
+                    </p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="card-slate rounded-2xl p-6">
+                    <div class="flex items-center justify-between mb-5">
+                        <span class="w-10 h-10 rounded-xl bg-slateElevated border border-ice/40 text-ice font-heading font-extrabold text-base flex items-center justify-center">
+                            3
+                        </span>
+                        <span class="px-2.5 py-1 rounded-md bg-slateElevated text-ice text-[11px] font-bold uppercase tracking-wider">День 2</span>
+                    </div>
+                    <h3 class="text-lg font-extrabold text-inkLight mb-2.5">Нанесение составов</h3>
+                    <p class="text-sm text-inkMuted leading-relaxed">
+                        Обрабатываем днище, арки, лонжероны, все скрытые полости, дренажи дверей и багажника, капот и подкапотное пространство.
+                    </p>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="card-slate rounded-2xl p-6">
+                    <div class="flex items-center justify-between mb-5">
+                        <span class="w-10 h-10 rounded-xl bg-slateElevated border border-brass/50 text-brass font-heading font-extrabold text-base flex items-center justify-center">
+                            4
+                        </span>
+                        <span class="px-2.5 py-1 rounded-md bg-slateElevated text-brass text-[11px] font-bold uppercase tracking-wider">Выдача</span>
+                    </div>
+                    <h3 class="text-lg font-extrabold text-inkLight mb-2.5">Фотоотчет и подъемник</h3>
+                    <p class="text-sm text-inkMuted leading-relaxed">
+                        Собираем автомобиль, отправляем подробный фотоотчет работ и выдаем авто с проверкой на подъемнике.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. PACKAGES, ARCH FLARES & MATERIAL-DEPENDENT ADD-ONS SECTION -->
+    <section id="packages" class="py-16 sm:py-24 border-b border-steelLine disciplined-surface">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-14">
+                <span class="inline-block px-3 py-1 rounded-lg bg-slateCard border border-steelLine text-ice text-xs font-extrabold uppercase tracking-widest">
+                    Комплексы, составы и цены
+                </span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-inkLight mt-3">
+                    Комплексы и выбор состава перед работой
+                </h2>
+                <p class="text-sm sm:text-base text-inkMuted mt-3">
+                    Выберите состав: <strong class="text-inkLight">Dinitrol</strong> (базовая цена: 950 / 1250 р.) или <strong class="text-ice">Masterwax</strong> (на 100 р. дешевле на базовых комплексах: 850 / 1150 р.). Оба варианта выполняются за 2 суток с мойкой, сушкой, обезжириванием, фотоотчетом и выдачей на подъемнике.
+                </p>
+
+                <!-- Compound Switcher in Pricing Section -->
+                <div class="inline-flex flex-wrap items-center justify-center gap-2 p-1.5 rounded-2xl bg-slateCard border border-steelLine mt-6">
+                    <button type="button" id="pricingCompoundDinitrol" onclick="selectCompound('dinitrol')" class="compound-pricing-btn px-5 py-2.5 rounded-xl bg-ice text-abyss font-extrabold text-xs sm:text-sm transition-colors cursor-pointer">
+                        Dinitrol (базовая цена)
+                    </button>
+                    <button type="button" id="pricingCompoundMasterwax" onclick="selectCompound('masterwax')" class="compound-pricing-btn px-5 py-2.5 rounded-xl text-inkMuted hover:text-inkLight font-extrabold text-xs sm:text-sm transition-colors cursor-pointer">
+                        Masterwax (−100 р.)
+                    </button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-7 sm:gap-8 items-stretch">
+
+                <!-- Standard Package Card -->
+                <div class="card-slate-ice rounded-3xl overflow-hidden flex flex-col justify-between">
+                    <div>
+                        <div class="bg-slateElevated/80 p-6 sm:p-8 border-b border-steelLine">
+                            <div class="flex items-start justify-between gap-4">
+                                <div>
+                                    <span id="standardCompoundTag" class="inline-block px-3 py-1 rounded-full bg-slateCard border border-steelLine text-ice text-xs font-bold mb-2.5">
+                                        2 суток • Состав Dinitrol
+                                    </span>
+                                    <h3 class="text-2xl sm:text-3xl font-extrabold text-inkLight">Стандартный</h3>
+                                </div>
+                                <div class="text-right shrink-0">
+                                    <div id="standardCardPrice" class="text-3xl sm:text-4xl font-extrabold text-ice">950 <span class="text-lg font-bold text-inkMuted">р.</span></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="p-6 sm:p-8">
+                            <ul class="space-y-3.5 text-sm text-inkLight/95">
+                                <li class="flex items-start gap-3">
+                                    <span class="w-5 h-5 rounded-full bg-slateElevated border border-ice/40 text-ice flex items-center justify-center shrink-0 mt-0.5">
+                                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" d="M5 13l4 4L19 7"/></svg>
+                                    </span>
+                                    <span>Снимаем защиты, теплоэкраны отгибаем <span class="text-inkMuted">(выхлоп не снимаем)</span></span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="w-5 h-5 rounded-full bg-slateElevated border border-ice/40 text-ice flex items-center justify-center shrink-0 mt-0.5">
+                                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" d="M5 13l4 4L19 7"/></svg>
+                                    </span>
+                                    <span>Мойка днища, глубокая сушка и обезжиривание</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="w-5 h-5 rounded-full bg-slateElevated border border-ice/40 text-ice flex items-center justify-center shrink-0 mt-0.5">
+                                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" d="M5 13l4 4L19 7"/></svg>
+                                    </span>
+                                    <span>Обработка днища, арок и лонжеронов</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="w-5 h-5 rounded-full bg-slateElevated border border-ice/40 text-ice flex items-center justify-center shrink-0 mt-0.5">
+                                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" d="M5 13l4 4L19 7"/></svg>
+                                    </span>
+                                    <span>Проливка всех скрытых полостей, дренажей дверей и багажника, капота и подкапотного пространства</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="w-5 h-5 rounded-full bg-slateElevated border border-brass/50 text-brass flex items-center justify-center shrink-0 mt-0.5">
+                                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" d="M5 13l4 4L19 7"/></svg>
+                                    </span>
+                                    <span class="font-semibold text-inkLight">Полный фотоотчет и выдача авто на подъемнике</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="px-6 sm:px-8 pb-6 sm:pb-8 pt-2">
+                        <button type="button" onclick="selectService('standard', true)" class="w-full inline-flex items-center justify-center px-6 py-4 rounded-2xl bg-slateElevated hover:bg-ice hover:text-abyss border border-ice/50 text-inkLight font-extrabold text-sm sm:text-base transition-colors cursor-pointer">
+                            Выбрать Стандарт
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Expanded Package Card (with Arch Flares treatment included) -->
+                <div class="card-slate-brass rounded-3xl overflow-hidden flex flex-col justify-between">
+                    <div>
+                        <div class="bg-slateElevated p-6 sm:p-8 border-b border-brass/35">
+                            <div class="flex items-start justify-between gap-4">
+                                <div>
+                                    <span id="expandedCompoundTag" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slateCard border border-brass/40 text-brass text-xs font-extrabold uppercase tracking-wider mb-2.5">
+                                        ★ Полный разбор • Dinitrol
+                                    </span>
+                                    <h3 class="text-2xl sm:text-3xl font-extrabold text-inkLight">Расширенный</h3>
+                                </div>
+                                <div class="text-right shrink-0">
+                                    <div id="expandedCardPrice" class="text-3xl sm:text-4xl font-extrabold text-brass">1250 <span class="text-lg font-bold text-inkMuted">р.</span></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="p-6 sm:p-8">
+                            <ul class="space-y-3.5 text-sm text-inkLight/95">
+                                <li class="flex items-start gap-3">
+                                    <span class="w-5 h-5 rounded-full bg-slateElevated border border-brass/50 text-brass flex items-center justify-center shrink-0 mt-0.5">
+                                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" d="M5 13l4 4L19 7"/></svg>
+                                    </span>
+                                    <span class="font-bold text-inkLight">Всё, что входит в комплекс «Стандартный»</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="w-5 h-5 rounded-full bg-slateElevated border border-brass/50 text-brass flex items-center justify-center shrink-0 mt-0.5">
+                                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" d="M5 13l4 4L19 7"/></svg>
+                                    </span>
+                                    <span><strong class="text-inkLight">Снимаем выхлопную систему и теплоэкраны</strong> для полноценной обработки тоннеля</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="w-5 h-5 rounded-full bg-slateElevated border border-brass/50 text-brass flex items-center justify-center shrink-0 mt-0.5">
+                                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" d="M5 13l4 4L19 7"/></svg>
+                                    </span>
+                                    <span><strong class="text-inkLight">Скидываем бампера и проливаем под ними</strong> все скрытые усилители и стыки</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="w-5 h-5 rounded-full bg-slateElevated border border-brass/50 text-brass flex items-center justify-center shrink-0 mt-0.5">
+                                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" d="M5 13l4 4L19 7"/></svg>
+                                    </span>
+                                    <span><strong class="text-inkLight">Припускаем топливный бак и обрабатываем всё под ним</strong></span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="w-5 h-5 rounded-full bg-slateElevated border border-brass/50 text-brass flex items-center justify-center shrink-0 mt-0.5">
+                                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" d="M5 13l4 4L19 7"/></svg>
+                                    </span>
+                                    <span><strong class="text-brass">Обработка под расширителями арок</strong> — защита кромок и креплений от влаги и пескоструя</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="w-5 h-5 rounded-full bg-slateElevated border border-brass/50 text-brass flex items-center justify-center shrink-0 mt-0.5">
+                                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" d="M5 13l4 4L19 7"/></svg>
+                                    </span>
+                                    <span class="font-semibold text-inkLight">Срок 2 суток, полный фотоотчет и выдача с осмотром на подъемнике</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="px-6 sm:px-8 pb-6 sm:pb-8 pt-2">
+                        <button type="button" onclick="selectService('expanded', true)" class="w-full inline-flex items-center justify-center px-6 py-4 rounded-2xl bg-brass hover:bg-brassBright text-abyss font-extrabold text-sm sm:text-base transition-colors shadow-brass cursor-pointer">
+                            Выбрать Расширенный
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Material-Dependent Additional Works Summary Bar -->
+            <div class="mt-8 card-slate rounded-3xl p-6 sm:p-7">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
+                    <div>
+                        <span class="text-xs font-extrabold uppercase tracking-wider text-ice">Дополнительные работы</span>
+                        <h3 class="text-lg sm:text-xl font-extrabold text-inkLight mt-0.5">
+                            Стоимость зависит от выбранного состава (<span id="addonsActiveCompoundLabel" class="text-brass">Dinitrol</span>)
+                        </h3>
+                    </div>
+                    <p class="text-xs text-inkMuted">
+                        Masterwax: 80 / 80 / 140 р. • Dinitrol: 100 / 100 / 160 р.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <!-- Add-on 1 -->
+                    <div class="p-4 rounded-2xl bg-abyss/80 border border-steelLine flex flex-col justify-between gap-3">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-1.5">
+                                <span class="text-xs font-bold text-inkMuted">Опция 1</span>
+                                <span id="pricingAddonPriceDoorTrims" class="text-sm font-extrabold text-brass">+100 р.</span>
+                            </div>
+                            <div class="text-sm font-extrabold text-inkLight">Обработка под накладками дверей</div>
+                            <p class="text-xs text-inkMuted mt-1">Защита металла и посадочных зон под накладками дверей.</p>
+                        </div>
+                        <button type="button" onclick="selectAddonAndScroll('door_trims')" class="text-left text-xs font-extrabold text-ice hover:text-iceSoft transition-colors cursor-pointer">
+                            Добавить в заявку →
+                        </button>
+                    </div>
+
+                    <!-- Add-on 2 -->
+                    <div class="p-4 rounded-2xl bg-abyss/80 border border-steelLine flex flex-col justify-between gap-3">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-1.5">
+                                <span class="text-xs font-bold text-inkMuted">Опция 2</span>
+                                <span id="pricingAddonPriceRocker" class="text-sm font-extrabold text-brass">+100 р.</span>
+                            </div>
+                            <div class="text-sm font-extrabold text-inkLight">Снятие порогов</div>
+                            <p class="text-xs text-inkMuted mt-1">Демонтаж пороговых накладок для глубокой обработки порогов.</p>
+                        </div>
+                        <button type="button" onclick="selectAddonAndScroll('rocker_removal')" class="text-left text-xs font-extrabold text-ice hover:text-iceSoft transition-colors cursor-pointer">
+                            Добавить в заявку →
+                        </button>
+                    </div>
+
+                    <!-- Add-on 3 -->
+                    <div class="p-4 rounded-2xl bg-abyss/80 border border-steelLine flex flex-col justify-between gap-3">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-1.5">
+                                <span class="text-xs font-bold text-inkMuted">Опция 3 • Комплексно</span>
+                                <span id="pricingAddonPriceCombined" class="text-sm font-extrabold text-brass">+160 р.</span>
+                            </div>
+                            <div class="text-sm font-extrabold text-inkLight">Снятие порогов и накладок дверей вместе</div>
+                            <p class="text-xs text-inkMuted mt-1">Выгодный совместный демонтаж порогов и накладок дверей.</p>
+                        </div>
+                        <button type="button" onclick="selectAddonAndScroll('combined_removal')" class="text-left text-xs font-extrabold text-ice hover:text-iceSoft transition-colors cursor-pointer">
+                            Добавить в заявку →
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. FREE INSPECTION BANNER -->
+    <section id="inspection" class="py-12 sm:py-16 border-b border-steelLine bg-abyss">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="rounded-3xl bg-slateCard border border-ice/40 p-7 sm:p-11 lg:p-12 shadow-slate flex flex-col lg:flex-row items-start lg:items-center justify-between gap-7 lg:gap-10">
+                <div class="max-w-2xl">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-slateElevated border border-steelLine text-ice text-xs font-extrabold uppercase tracking-wider mb-4">
+                        ✓ Бесплатно • Без навязывания
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-inkLight mb-3">
+                        Бесплатный осмотр днища на подъемнике в Минске
+                    </h2>
+                    <p class="text-sm sm:text-base text-inkMuted leading-relaxed">
+                        Сомневаетесь, пора ли делать антикор? Поднимем автомобиль на подъемнике, вместе оценим состояние днища, порогов и арок и честно подскажем оптимальный комплекс и состав под ваши задачи.
+                    </p>
+                </div>
+
+                <div class="w-full lg:w-auto shrink-0">
+                    <button type="button" onclick="selectService('inspection', true)" class="w-full lg:w-auto inline-flex items-center justify-center px-7 py-4 rounded-2xl bg-brass hover:bg-brassBright text-abyss font-extrabold text-sm sm:text-base transition-colors shadow-brass cursor-pointer">
+                        Записаться на бесплатный осмотр →
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. FAQ ACCORDION SECTION -->
+    <section id="faq" class="py-16 sm:py-24 border-b border-steelLine bg-abyss">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6">
+            <div class="mb-10">
+                <span class="inline-block px-3 py-1 rounded-lg bg-slateCard border border-steelLine text-ice text-xs font-extrabold uppercase tracking-widest">
+                    Частые вопросы
+                </span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-inkLight mt-3">
+                    Честные ответы перед записью
+                </h2>
+            </div>
+
+            <div class="space-y-3.5" id="faqContainer">
+                <!-- FAQ 1 -->
+                <div class="card-slate rounded-2xl overflow-hidden">
+                    <button type="button" onclick="toggleFaq(this)" class="w-full px-5 sm:px-6 py-4 sm:py-5 text-left flex items-center justify-between gap-4 font-extrabold text-sm sm:text-base text-inkLight hover:bg-slateElevated/60 transition-colors cursor-pointer">
+                        <span>Почему обработка занимает 2 суток, а не несколько часов?</span>
+                        <span class="w-8 h-8 rounded-lg bg-slateElevated border border-steelLine text-ice flex items-center justify-center shrink-0">
+                            <svg class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" d="M19 9l-7 7-7-7"/></svg>
+                        </span>
+                    </button>
+                    <div class="faq-answer hidden px-5 sm:px-6 pb-5 text-sm text-inkMuted leading-relaxed border-t border-steelLine pt-3.5">
+                        За пару часов невозможно качественно отмыть днище, полностью высушить металл и скрытые полости и аккуратно нанести составы без спешки. Нанесение защитного слоя на влажный металл удерживает влагу внутри полостей. Цикл в 2 суток необходим для полноценной сушки, обезжиривания и надежного результата.
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="card-slate rounded-2xl overflow-hidden">
+                    <button type="button" onclick="toggleFaq(this)" class="w-full px-5 sm:px-6 py-4 sm:py-5 text-left flex items-center justify-between gap-4 font-extrabold text-sm sm:text-base text-inkLight hover:bg-slateElevated/60 transition-colors cursor-pointer">
+                        <span>В чем разница между комплексами «Стандартный» и «Расширенный» и выбором состава?</span>
+                        <span class="w-8 h-8 rounded-lg bg-slateElevated border border-steelLine text-ice flex items-center justify-center shrink-0">
+                            <svg class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" d="M19 9l-7 7-7-7"/></svg>
+                        </span>
+                    </button>
+                    <div class="faq-answer hidden px-5 sm:px-6 pb-5 text-sm text-inkMuted leading-relaxed border-t border-steelLine pt-3.5">
+                        В комплексе «Стандартный» снимаем защиты и отгибаем теплоэкраны без снятия выхлопа. В комплексе «Расширенный» дополнительно снимаем выхлопную систему, скидываем бампера, припускаем топливный бак и выполняем обработку под расширителями арок. Перед работой можно выбрать состав Dinitrol (базовая цена: 950 / 1250 р.) или Masterwax (на 100 р. дешевле на базовых комплексах: 850 / 1150 р.).
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="card-slate rounded-2xl overflow-hidden">
+                    <button type="button" onclick="toggleFaq(this)" class="w-full px-5 sm:px-6 py-4 sm:py-5 text-left flex items-center justify-between gap-4 font-extrabold text-sm sm:text-base text-inkLight hover:bg-slateElevated/60 transition-colors cursor-pointer">
+                        <span>Как я смогу проверить качество работ в скрытых зонах?</span>
+                        <span class="w-8 h-8 rounded-lg bg-slateElevated border border-steelLine text-ice flex items-center justify-center shrink-0">
+                            <svg class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" d="M19 9l-7 7-7-7"/></svg>
+                        </span>
+                    </button>
+                    <div class="faq-answer hidden px-5 sm:px-6 pb-5 text-sm text-inkMuted leading-relaxed border-t border-steelLine pt-3.5">
+                        На каждом этапе мы делаем фотоотчет: показываем состояние до мойки, подготовленный сухой металл, разобранные и обработанные зоны и финальный результат. При выдаче мы обязательно поднимаем автомобиль на подъемнике для вашего личного осмотра.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. INTERACTIVE BOOKING FORM SECTION -->
+    <section id="booking" class="py-16 sm:py-24 disciplined-surface">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+
+                <!-- Left Column: Info & Live Selected Summary -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div>
+                        <span class="inline-block px-3 py-1 rounded-lg bg-slateCard border border-steelLine text-brass text-xs font-extrabold uppercase tracking-widest">
+                            Быстрая запись
+                        </span>
+                        <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-inkLight mt-3">
+                            Оставьте заявку за 30 секунд
+                        </h2>
+                        <p class="text-sm sm:text-base text-inkMuted mt-3 leading-relaxed">
+                            Заполните форму — текст заявки сформируется автоматически и сразу откроется в Telegram для подтверждения даты в Минске.
+                        </p>
+                    </div>
+
+                    <!-- Dynamic Selected Package Summary -->
+                    <div id="summaryCard" class="card-slate rounded-2xl p-6 border-l-4 border-l-ice space-y-2.5">
+                        <div class="flex items-center justify-between gap-2">
+                            <span class="text-xs font-extrabold uppercase tracking-wider text-ice">Выбранный вариант</span>
+                            <span id="summaryBadge" class="px-2.5 py-0.5 rounded-full bg-slateElevated text-ice text-xs font-bold">2 суток</span>
+                        </div>
+                        <div class="flex items-baseline justify-between gap-2 pt-1">
+                            <div id="summaryTitle" class="text-xl font-extrabold text-inkLight">Стандартный</div>
+                            <div id="summaryPrice" class="text-2xl font-extrabold text-ice">950 р.</div>
+                        </div>
+                        <div id="summaryCompoundNote" class="text-xs font-bold text-iceSoft">
+                            Состав перед работой: Dinitrol
+                        </div>
+                        <div id="summaryAddonsList" class="hidden text-xs font-bold text-brass space-y-0.5"></div>
+                        <p id="summaryDesc" class="text-xs text-inkMuted leading-relaxed">
+                            Снимаем защиты, отгибаем теплоэкраны. Мойка, сушка, обезжиривание, днище, арки, лонжероны, скрытые полости, дренажи, капот/багажник, фотоотчет и выдача на подъемнике.
+                        </p>
+                    </div>
+
+                    <!-- Direct Contact Card -->
+                    <div class="card-slate rounded-2xl p-6 space-y-4">
+                        <div class="text-sm font-extrabold text-inkLight">Прямая связь:</div>
+                        <a href="tel:+375256999013" class="flex items-center gap-3.5 text-lg font-extrabold text-inkLight hover:text-ice transition-colors">
+                            <span class="w-11 h-11 rounded-xl bg-slateElevated border border-ice/40 text-ice flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                            </span>
+                            +375 (25) 699-90-13
+                        </a>
+                        <div class="flex flex-wrap gap-2.5 pt-1">
+                            <a id="directTelegramBadge" href="https://t.me/+375256999013" target="_blank" rel="noopener" class="px-4 py-2.5 rounded-xl bg-slateElevated hover:bg-ice hover:text-abyss border border-ice/40 text-xs font-extrabold text-ice transition-colors">
+                                Написать в Telegram
+                            </a>
+                            <a href="tel:+375256999013" class="px-4 py-2.5 rounded-xl bg-slateElevated hover:bg-abyss border border-steelLine text-xs font-extrabold text-inkLight transition-colors">
+                                Позвонить сейчас
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Interactive Form Card -->
+                <div class="lg:col-span-7">
+                    <div class="card-slate rounded-3xl p-6 sm:p-8">
+                        <form id="bookingForm" class="space-y-5" novalidate>
+
+                            <!-- 1. Car Make, Model & Year -->
+                            <div>
+                                <label for="carModel" class="block text-xs font-extrabold uppercase tracking-wider text-inkLight mb-2">
+                                    1. Марка, модель и год авто *
+                                </label>
+                                <input type="text" id="carModel" name="carModel" required placeholder="Например: Geely Coolray 2022 или VW Passat B8" class="w-full px-4 py-3.5 rounded-xl bg-abyss border border-steelLine text-inkLight placeholder-slate-500 text-sm font-medium focus:outline-none focus:bg-slateElevated focus:border-ice focus:ring-2 focus:ring-ice/20 transition-all">
+                            </div>
+
+                            <!-- 2. Material Selection Before Work (Dinitrol / Masterwax) -->
+                            <div>
+                                <label class="block text-xs font-extrabold uppercase tracking-wider text-inkLight mb-2.5">
+                                    2. Состав перед работой
+                                </label>
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                    <button type="button" data-compound="dinitrol" onclick="selectCompound('dinitrol')" class="compound-form-btn text-left p-3.5 rounded-2xl border-2 border-ice bg-slateElevated transition-all cursor-pointer">
+                                        <div class="flex items-center justify-between gap-2">
+                                            <span class="text-sm font-extrabold text-inkLight">Dinitrol</span>
+                                            <span class="text-[11px] font-bold text-ice">Базовая цена</span>
+                                        </div>
+                                        <div class="text-xs text-inkMuted mt-1">950 р. Стандарт / 1250 р. Расширенный</div>
+                                    </button>
+
+                                    <button type="button" data-compound="masterwax" onclick="selectCompound('masterwax')" class="compound-form-btn text-left p-3.5 rounded-2xl border border-steelLine bg-abyss/80 hover:border-brass/60 transition-all cursor-pointer">
+                                        <div class="flex items-center justify-between gap-2">
+                                            <span class="text-sm font-extrabold text-inkLight">Masterwax</span>
+                                            <span class="text-[11px] font-extrabold text-brass">−100 р. на базе</span>
+                                        </div>
+                                        <div class="text-xs text-inkMuted mt-1">850 р. Стандарт / 1150 р. Расширенный</div>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- 3. Service Selector Pills -->
+                            <div>
+                                <label class="block text-xs font-extrabold uppercase tracking-wider text-inkLight mb-2.5">
+                                    3. Выбор комплекса
+                                </label>
+                                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                                    <button type="button" data-service="standard" onclick="selectService('standard', false)" class="service-btn text-left p-3.5 rounded-2xl border-2 border-ice bg-slateElevated transition-all cursor-pointer">
+                                        <div class="text-[11px] font-bold text-ice">2 суток</div>
+                                        <div class="text-sm font-extrabold text-inkLight mt-0.5">Стандартный</div>
+                                        <div id="formStandardPrice" class="text-sm font-extrabold text-ice mt-1">950 р.</div>
+                                    </button>
+
+                                    <button type="button" data-service="expanded" onclick="selectService('expanded', false)" class="service-btn text-left p-3.5 rounded-2xl border border-steelLine bg-abyss/80 hover:border-brass/60 transition-all cursor-pointer">
+                                        <div class="text-[11px] font-bold text-brass">2 суток • Полный</div>
+                                        <div class="text-sm font-extrabold text-inkLight mt-0.5">Расширенный</div>
+                                        <div id="formExpandedPrice" class="text-sm font-extrabold text-brass mt-1">1250 р.</div>
+                                    </button>
+
+                                    <button type="button" data-service="inspection" onclick="selectService('inspection', false)" class="service-btn text-left p-3.5 rounded-2xl border border-steelLine bg-abyss/80 hover:border-ice/50 transition-all cursor-pointer">
+                                        <div class="text-[11px] font-bold text-iceSoft">На подъемнике</div>
+                                        <div class="text-sm font-extrabold text-inkLight mt-0.5">Бесплатный осмотр</div>
+                                        <div class="text-sm font-extrabold text-iceSoft mt-1">0 р.</div>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- 4. Compact Horizontal Scroll Strip ("Кубик") for 3 Additional Works -->
+                            <div>
+                                <div class="flex items-center justify-between gap-2 mb-2">
+                                    <label class="block text-xs font-extrabold uppercase tracking-wider text-inkLight">
+                                        4. Дополнительные работы
+                                    </label>
+                                    <span class="text-[11px] font-semibold text-ice">
+                                        Пролистните вправо →
+                                    </span>
+                                </div>
+
+                                <div class="p-2.5 rounded-2xl bg-abyss/90 border border-steelLine">
+                                    <div id="addonsHorizontalTrack" class="addons-scroll-track flex gap-2.5 overflow-x-auto pb-1.5">
+                                        <!-- Item 1: Door trims treatment -->
+                                        <label for="addonDoorTrims" id="addonCardDoorTrims" class="snap-start shrink-0 w-[160px] sm:w-[168px] flex flex-col justify-between p-3 rounded-xl bg-slateCard hover:bg-slateElevated border border-steelLine cursor-pointer transition-all select-none">
+                                            <div class="flex items-start justify-between gap-2 mb-2">
+                                                <input type="checkbox" id="addonDoorTrims" data-addon="door_trims" onchange="handleAddonChange('door_trims')" class="mt-0.5 w-4 h-4 rounded accent-brass cursor-pointer shrink-0">
+                                                <span id="addonPriceDoorTrims" class="text-xs font-extrabold text-brass shrink-0">+100 р.</span>
+                                            </div>
+                                            <div class="text-xs font-bold text-inkLight leading-snug">
+                                                Обработка под накладками дверей
+                                            </div>
+                                        </label>
+
+                                        <!-- Item 2: Rocker removal -->
+                                        <label for="addonRockerRemoval" id="addonCardRockerRemoval" class="snap-start shrink-0 w-[160px] sm:w-[168px] flex flex-col justify-between p-3 rounded-xl bg-slateCard hover:bg-slateElevated border border-steelLine cursor-pointer transition-all select-none">
+                                            <div class="flex items-start justify-between gap-2 mb-2">
+                                                <input type="checkbox" id="addonRockerRemoval" data-addon="rocker_removal" onchange="handleAddonChange('rocker_removal')" class="mt-0.5 w-4 h-4 rounded accent-brass cursor-pointer shrink-0">
+                                                <span id="addonPriceRockerRemoval" class="text-xs font-extrabold text-brass shrink-0">+100 р.</span>
+                                            </div>
+                                            <div class="text-xs font-bold text-inkLight leading-snug">
+                                                Снятие порогов
+                                            </div>
+                                        </label>
+
+                                        <!-- Item 3: Combined rocker + door trims removal -->
+                                        <label for="addonCombinedRemoval" id="addonCardCombinedRemoval" class="snap-start shrink-0 w-[176px] sm:w-[184px] flex flex-col justify-between p-3 rounded-xl bg-slateCard hover:bg-slateElevated border border-steelLine cursor-pointer transition-all select-none">
+                                            <div class="flex items-start justify-between gap-2 mb-2">
+                                                <input type="checkbox" id="addonCombinedRemoval" data-addon="combined_removal" onchange="handleAddonChange('combined_removal')" class="mt-0.5 w-4 h-4 rounded accent-brass cursor-pointer shrink-0">
+                                                <span id="addonPriceCombinedRemoval" class="text-xs font-extrabold text-brass shrink-0">+160 р.</span>
+                                            </div>
+                                            <div class="text-xs font-bold text-inkLight leading-snug">
+                                                Снятие порогов и накладок дверей вместе
+                                            </div>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 5. Contact Phone -->
+                            <div>
+                                <label for="clientPhone" class="block text-xs font-extrabold uppercase tracking-wider text-inkLight mb-2">
+                                    5. Контактный телефон *
+                                </label>
+                                <input type="tel" id="clientPhone" name="clientPhone" required placeholder="+375 (29) 000-00-00" class="w-full px-4 py-3.5 rounded-xl bg-abyss border border-steelLine text-inkLight placeholder-slate-500 text-sm font-medium focus:outline-none focus:bg-slateElevated focus:border-ice focus:ring-2 focus:ring-ice/20 transition-all">
+                            </div>
+
+                            <!-- 6. Preferred Day / Comment -->
+                            <div>
+                                <label for="bookingComment" class="block text-xs font-extrabold uppercase tracking-wider text-inkLight mb-2">
+                                    6. Удобный день / комментарий
+                                </label>
+                                <input type="text" id="bookingComment" name="bookingComment" placeholder="Например: удобно пригнать в четверг утром" class="w-full px-4 py-3.5 rounded-xl bg-abyss border border-steelLine text-inkLight placeholder-slate-500 text-sm font-medium focus:outline-none focus:bg-slateElevated focus:border-ice focus:ring-2 focus:ring-ice/20 transition-all">
+                            </div>
+
+                            <!-- Validation Alert -->
+                            <div id="formError" class="hidden p-3.5 rounded-xl bg-red-950/70 border border-red-500/40 text-xs text-red-200 font-semibold">
+                                Пожалуйста, укажите марку, модель и год автомобиля, а также ваш контактный телефон.
+                            </div>
+
+                            <!-- Primary Submit Button -->
+                            <button type="submit" class="w-full py-4 px-6 rounded-2xl bg-brass hover:bg-brassBright text-abyss font-extrabold text-sm sm:text-base transition-colors cursor-pointer flex items-center justify-center gap-2.5 shadow-brass">
+                                <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                                Отправить заявку в Telegram
+                            </button>
+
+                            <p class="text-[11px] text-inkMuted text-center">
+                                После нажатия откроется диалог в Telegram с уже подставленным текстом вашей заявки.
+                            </p>
+                        </form>
+
+                        <!-- Confirmation & Copy Fallback Panel -->
+                        <div id="bookingConfirmation" class="hidden space-y-5">
+                            <div class="flex items-center gap-3.5 pb-4 border-b border-steelLine">
+                                <div class="w-11 h-11 rounded-2xl bg-slateElevated border border-ice/50 text-ice flex items-center justify-center shrink-0">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                                </div>
+                                <div>
+                                    <h3 class="text-lg font-extrabold text-inkLight">Заявка сформирована!</h3>
+                                    <p class="text-xs text-inkMuted">Мы открыли Telegram. Также вы можете скопировать текст ниже или позвонить напрямую.</p>
+                                </div>
+                            </div>
+
+                            <div class="p-4 rounded-2xl bg-abyss border border-steelLine">
+                                <pre id="formattedApplication" class="text-xs sm:text-sm text-inkLight whitespace-pre-wrap font-sans leading-relaxed"></pre>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                <a id="telegramSendLink" href="https://t.me/+375256999013" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded-xl bg-brass hover:bg-brassBright text-abyss font-extrabold text-sm transition-colors shadow-brass">
+                                    Открыть Telegram снова
+                                </a>
+                                <button type="button" id="copyBtn" onclick="copyBookingText()" class="inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded-xl bg-slateElevated hover:bg-abyss border border-steelLine text-inkLight font-bold text-sm transition-colors cursor-pointer">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+                                    <span id="copyBtnText">Скопировать текст заявки</span>
+                                </button>
+                            </div>
+
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-2 text-xs">
+                                <a href="tel:+375256999013" class="inline-flex items-center gap-1.5 text-ice font-extrabold underline underline-offset-4 hover:text-iceSoft">
+                                    Позвонить +375 (25) 699-90-13
+                                </a>
+                                <button type="button" onclick="resetBookingForm()" class="text-left sm:text-right text-inkMuted hover:text-inkLight font-semibold transition-colors cursor-pointer">
+                                    ← Изменить данные заявки
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-10 bg-abyss border-t border-steelLine">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+            <div>
+                <div class="flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-lg bg-slateElevated border border-ice/40 text-ice font-heading font-extrabold text-xs flex items-center justify-center">АМ</span>
+                    <span class="font-heading font-extrabold text-inkLight text-base">АНТИКОР МИНСК</span>
+                </div>
+                <p class="text-xs text-inkMuted mt-2">
+                    Профессиональная антикоррозийная защита кузова в Минске • Цикл 2 суток • +375 (25) 699-90-13
+                </p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3">
+                <a id="footerTelegramLink" href="https://t.me/+375256999013" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slateCard hover:bg-slateElevated border border-steelLine text-xs font-extrabold text-ice transition-colors">
+                    Telegram
+                </a>
+                <a href="tel:+375256999013" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-brass hover:bg-brassBright text-abyss text-xs font-extrabold transition-colors">
+                    +375 (25) 699-90-13
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Контакт для приема заявок в Telegram (номер с '+' или юзернейм без '@')
+        const TELEGRAM_TARGET = '+375256999013';
+        const BASE_COMPLEX_DISCOUNT_MASTERWAX = 100;
+
+        // Конфигурация материалов (Dinitrol / Masterwax) и цен доп. работ
+        const compoundsData = {
+            dinitrol: {
+                key: 'dinitrol',
+                name: 'Dinitrol',
+                complexDiscount: 0,
+                addons: {
+                    door_trims: 100,
+                    rocker_removal: 100,
+                    combined_removal: 160
+                }
+            },
+            masterwax: {
+                key: 'masterwax',
+                name: 'Masterwax',
+                complexDiscount: BASE_COMPLEX_DISCOUNT_MASTERWAX,
+                addons: {
+                    door_trims: 80,
+                    rocker_removal: 80,
+                    combined_removal: 140
+                }
+            }
+        };
+
+        const addonLabels = {
+            door_trims: 'Обработка под накладками дверей',
+            rocker_removal: 'Снятие порогов',
+            combined_removal: 'Снятие порогов и накладок дверей вместе'
+        };
+
+        const servicesData = {
+            standard: {
+                title: 'Стандартный',
+                basePrice: 950,
+                badge: '2 суток',
+                accent: 'ice',
+                desc: 'Снимаем защиты, отгибаем теплоэкраны. Мойка, сушка, обезжиривание, днище, арки, лонжероны, скрытые полости, дренажи, капот/багажник, фотоотчет и выдача на подъемнике.'
+            },
+            expanded: {
+                title: 'Расширенный',
+                basePrice: 1250,
+                badge: '2 суток • Полный разбор',
+                accent: 'brass',
+                desc: 'Всё из Стандартного + снимаем выхлоп, теплоэкраны, бампера, припускаем топливный бак и делаем обработку под расширителями арок, фотоотчет и выдача на подъемнике.'
+            },
+            inspection: {
+                title: 'Бесплатный осмотр на подъемнике',
+                basePrice: 0,
+                badge: 'Осмотр в Минске',
+                accent: 'ice',
+                desc: 'Осмотр днища, порогов и арок на подъемнике в Минске перед антикором с честной рекомендацией по комплексу и составу.'
+            }
+        };
+
+        let currentServiceKey = 'standard';
+        let currentCompoundKey = 'dinitrol';
+
+        // Инициализация прямых ссылок и интерфейса при загрузке страницы
+        window.addEventListener('DOMContentLoaded', () => {
+            const directUrl = `https://t.me/${TELEGRAM_TARGET}`;
+            const badge = document.getElementById('directTelegramBadge');
+            const footerLink = document.getElementById('footerTelegramLink');
+            if (badge) badge.href = directUrl;
+            if (footerLink) footerLink.href = directUrl;
+
+            selectCompound('dinitrol');
+            selectService('standard', false);
+            syncAddonCardsVisualState();
+        });
+
+        // Стоимость комплекса с учетом выбранного состава
+        function getServicePrice(serviceKey) {
+            const service = servicesData[serviceKey];
+            if (!service || service.basePrice === 0) return 0;
+            const compound = compoundsData[currentCompoundKey];
+            return Math.max(0, service.basePrice - compound.complexDiscount);
+        }
+
+        // Стоимость доп. работы с учетом выбранного состава
+        function getAddonPrice(addonKey) {
+            const compound = compoundsData[currentCompoundKey];
+            return compound && typeof compound.addons[addonKey] === 'number'
+                ? compound.addons[addonKey]
+                : 0;
+        }
+
+        // Список выбранных доп. работ с актуальными ценами
+        function getSelectedAddons() {
+            const selected = [];
+            const doorTrimsEl = document.getElementById('addonDoorTrims');
+            const rockerEl = document.getElementById('addonRockerRemoval');
+            const combinedEl = document.getElementById('addonCombinedRemoval');
+
+            if (combinedEl && combinedEl.checked) {
+                selected.push({
+                    key: 'combined_removal',
+                    label: addonLabels.combined_removal,
+                    price: getAddonPrice('combined_removal')
+                });
+                return selected;
+            }
+
+            if (doorTrimsEl && doorTrimsEl.checked) {
+                selected.push({
+                    key: 'door_trims',
+                    label: addonLabels.door_trims,
+                    price: getAddonPrice('door_trims')
+                });
+            }
+
+            if (rockerEl && rockerEl.checked) {
+                selected.push({
+                    key: 'rocker_removal',
+                    label: addonLabels.rocker_removal,
+                    price: getAddonPrice('rocker_removal')
+                });
+            }
+
+            return selected;
+        }
+
+        // Итоговая ориентировочная стоимость
+        function getCalculatedTotal() {
+            const complexPrice = getServicePrice(currentServiceKey);
+            const addonsSum = getSelectedAddons().reduce((sum, item) => sum + item.price, 0);
+            return complexPrice + addonsSum;
+        }
+
+        // Переключение состава (Dinitrol / Masterwax)
+        function selectCompound(compoundKey) {
+            if (!compoundsData[compoundKey]) return;
+            currentCompoundKey = compoundKey;
+            const compound = compoundsData[compoundKey];
+
+            const pricingDinitrolBtn = document.getElementById('pricingCompoundDinitrol');
+            const pricingMasterwaxBtn = document.getElementById('pricingCompoundMasterwax');
+            if (pricingDinitrolBtn && pricingMasterwaxBtn) {
+                if (compoundKey === 'dinitrol') {
+                    pricingDinitrolBtn.className = 'compound-pricing-btn px-5 py-2.5 rounded-xl bg-ice text-abyss font-extrabold text-xs sm:text-sm transition-colors cursor-pointer';
+                    pricingMasterwaxBtn.className = 'compound-pricing-btn px-5 py-2.5 rounded-xl text-inkMuted hover:text-inkLight font-extrabold text-xs sm:text-sm transition-colors cursor-pointer';
+                } else {
+                    pricingMasterwaxBtn.className = 'compound-pricing-btn px-5 py-2.5 rounded-xl bg-brass text-abyss font-extrabold text-xs sm:text-sm transition-colors cursor-pointer';
+                    pricingDinitrolBtn.className = 'compound-pricing-btn px-5 py-2.5 rounded-xl text-inkMuted hover:text-inkLight font-extrabold text-xs sm:text-sm transition-colors cursor-pointer';
+                }
+            }
+
+            document.querySelectorAll('.compound-form-btn').forEach(btn => {
+                const key = btn.dataset.compound;
+                if (key === compoundKey) {
+                    btn.className = key === 'dinitrol'
+                        ? 'compound-form-btn text-left p-3.5 rounded-2xl border-2 border-ice bg-slateElevated transition-all cursor-pointer'
+                        : 'compound-form-btn text-left p-3.5 rounded-2xl border-2 border-brass bg-slateElevated transition-all cursor-pointer';
+                } else {
+                    btn.className = 'compound-form-btn text-left p-3.5 rounded-2xl border border-steelLine bg-abyss/80 hover:border-slate-500 transition-all cursor-pointer';
+                }
+            });
+
+            const stdPrice = getServicePrice('standard');
+            const expPrice = getServicePrice('expanded');
+
+            const stdCardPriceEl = document.getElementById('standardCardPrice');
+            const expCardPriceEl = document.getElementById('expandedCardPrice');
+            const formStdPriceEl = document.getElementById('formStandardPrice');
+            const formExpPriceEl = document.getElementById('formExpandedPrice');
+
+            if (stdCardPriceEl) stdCardPriceEl.innerHTML = `${stdPrice} <span class="text-lg font-bold text-inkMuted">р.</span>`;
+            if (expCardPriceEl) expCardPriceEl.innerHTML = `${expPrice} <span class="text-lg font-bold text-inkMuted">р.</span>`;
+            if (formStdPriceEl) formStdPriceEl.textContent = `${stdPrice} р.`;
+            if (formExpPriceEl) formExpPriceEl.textContent = `${expPrice} р.`;
+
+            const stdTag = document.getElementById('standardCompoundTag');
+            const expTag = document.getElementById('expandedCompoundTag');
+            const addonsActiveCompoundLabel = document.getElementById('addonsActiveCompoundLabel');
+
+            if (stdTag) stdTag.textContent = `2 суток • Состав ${compound.name}`;
+            if (expTag) expTag.textContent = `★ Полный разбор • ${compound.name}`;
+            if (addonsActiveCompoundLabel) addonsActiveCompoundLabel.textContent = compound.name;
+
+            updateAddonsPricesDisplay();
+            updateSummaryDisplay();
+        }
+
+        // Обновление цен всех дополнительных работ под выбранный состав
+        function updateAddonsPricesDisplay() {
+            const pDoor = getAddonPrice('door_trims');
+            const pRocker = getAddonPrice('rocker_removal');
+            const pCombined = getAddonPrice('combined_removal');
+
+            const cardDoor = document.getElementById('pricingAddonPriceDoorTrims');
+            const cardRocker = document.getElementById('pricingAddonPriceRocker');
+            const cardCombined = document.getElementById('pricingAddonPriceCombined');
+            if (cardDoor) cardDoor.textContent = `+${pDoor} р.`;
+            if (cardRocker) cardRocker.textContent = `+${pRocker} р.`;
+            if (cardCombined) cardCombined.textContent = `+${pCombined} р.`;
+
+            const formDoor = document.getElementById('addonPriceDoorTrims');
+            const formRocker = document.getElementById('addonPriceRockerRemoval');
+            const formCombined = document.getElementById('addonPriceCombinedRemoval');
+            if (formDoor) formDoor.textContent = `+${pDoor} р.`;
+            if (formRocker) formRocker.textContent = `+${pRocker} р.`;
+            if (formCombined) formCombined.textContent = `+${pCombined} р.`;
+        }
+
+        // Визуальное выделение карточек внутри горизонтального контейнера доп. работ
+        function syncAddonCardsVisualState() {
+            const items = [
+                { id: 'addonDoorTrims', cardId: 'addonCardDoorTrims', widthClass: 'w-[160px] sm:w-[168px]' },
+                { id: 'addonRockerRemoval', cardId: 'addonCardRockerRemoval', widthClass: 'w-[160px] sm:w-[168px]' },
+                { id: 'addonCombinedRemoval', cardId: 'addonCardCombinedRemoval', widthClass: 'w-[176px] sm:w-[184px]' }
+            ];
+
+            items.forEach(({ id, cardId, widthClass }) => {
+                const checkbox = document.getElementById(id);
+                const card = document.getElementById(cardId);
+                if (!checkbox || !card) return;
+
+                if (checkbox.checked) {
+                    card.className = `snap-start shrink-0 ${widthClass} flex flex-col justify-between p-3 rounded-xl bg-slateElevated border-2 border-brass cursor-pointer transition-all select-none`;
+                } else {
+                    card.className = `snap-start shrink-0 ${widthClass} flex flex-col justify-between p-3 rounded-xl bg-slateCard hover:bg-slateElevated border border-steelLine cursor-pointer transition-all select-none`;
+                }
+            });
+        }
+
+        // Логика взаимоисключения между одиночными позициями и совместным снятием порогов + накладок
+        function handleAddonChange(changedKey) {
+            const doorEl = document.getElementById('addonDoorTrims');
+            const rockerEl = document.getElementById('addonRockerRemoval');
+            const combinedEl = document.getElementById('addonCombinedRemoval');
+
+            if (changedKey === 'combined_removal' && combinedEl.checked) {
+                doorEl.checked = false;
+                rockerEl.checked = false;
+            } else if ((changedKey === 'door_trims' || changedKey === 'rocker_removal') && (doorEl.checked || rockerEl.checked)) {
+                combinedEl.checked = false;
+            }
+
+            syncAddonCardsVisualState();
+            updateSummaryDisplay();
+        }
+
+        // Активация доп. опции из блока цен и плавный переход к форме
+        function selectAddonAndScroll(addonKey) {
+            const checkbox = document.querySelector(`input[data-addon="${addonKey}"]`);
+            if (checkbox) {
+                checkbox.checked = true;
+                handleAddonChange(addonKey);
+            }
+
+            const bookingEl = document.getElementById('booking');
+            if (bookingEl) {
+                bookingEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+
+        // Обновление карточки сводки слева от формы
+        function updateSummaryDisplay() {
+            const service = servicesData[currentServiceKey];
+            const compound = compoundsData[currentCompoundKey];
+            const selectedAddons = getSelectedAddons();
+            const total = getCalculatedTotal();
+
+            const summaryCard = document.getElementById('summaryCard');
+            const summaryTitle = document.getElementById('summaryTitle');
+            const summaryPrice = document.getElementById('summaryPrice');
+            const summaryBadge = document.getElementById('summaryBadge');
+            const summaryDesc = document.getElementById('summaryDesc');
+            const summaryCompoundNote = document.getElementById('summaryCompoundNote');
+            const summaryAddonsList = document.getElementById('summaryAddonsList');
+
+            summaryTitle.textContent = service.title;
+            summaryBadge.textContent = service.badge;
+            summaryDesc.textContent = service.desc;
+            summaryCompoundNote.textContent = `Состав перед работой: ${compound.name}`;
+            summaryPrice.textContent = `${total} р.`;
+
+            if (selectedAddons.length > 0) {
+                summaryAddonsList.classList.remove('hidden');
+                summaryAddonsList.innerHTML = selectedAddons
+                    .map(item => `<div>+ ${item.label} (+${item.price} р.)</div>`)
+                    .join('');
+            } else {
+                summaryAddonsList.classList.add('hidden');
+                summaryAddonsList.innerHTML = '';
+            }
+
+            if (service.accent === 'brass') {
+                summaryCard.className = 'card-slate rounded-2xl p-6 border-l-4 border-l-brass space-y-2.5';
+                summaryPrice.className = 'text-2xl font-extrabold text-brass';
+            } else {
+                summaryCard.className = 'card-slate rounded-2xl p-6 border-l-4 border-l-ice space-y-2.5';
+                summaryPrice.className = 'text-2xl font-extrabold text-ice';
+            }
+        }
+
+        // Выбор комплекса
+        function selectService(key, shouldScroll = false) {
+            if (!servicesData[key]) return;
+            currentServiceKey = key;
+
+            document.querySelectorAll('.service-btn').forEach(btn => {
+                const btnKey = btn.dataset.service;
+                if (btnKey === key) {
+                    btn.className = btnKey === 'expanded'
+                        ? 'service-btn text-left p-3.5 rounded-2xl border-2 border-brass bg-slateElevated transition-all cursor-pointer'
+                        : 'service-btn text-left p-3.5 rounded-2xl border-2 border-ice bg-slateElevated transition-all cursor-pointer';
+                } else {
+                    btn.className = 'service-btn text-left p-3.5 rounded-2xl border border-steelLine bg-abyss/80 hover:border-slate-500 transition-all cursor-pointer';
+                }
+            });
+
+            updateSummaryDisplay();
+
+            const confirmation = document.getElementById('bookingConfirmation');
+            const form = document.getElementById('bookingForm');
+            if (confirmation && form && !confirmation.classList.contains('hidden')) {
+                confirmation.classList.add('hidden');
+                form.classList.remove('hidden');
+            }
+
+            if (shouldScroll) {
+                const bookingEl = document.getElementById('booking');
+                if (bookingEl) {
+                    bookingEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            }
+        }
+
+        // Аккордеон FAQ
+        function toggleFaq(button) {
+            const answer = button.nextElementSibling;
+            const icon = button.querySelector('svg');
+            const isHidden = answer.classList.contains('hidden');
+
+            document.querySelectorAll('.faq-answer').forEach(el => el.classList.add('hidden'));
+            document.querySelectorAll('#faqContainer button svg').forEach(svg => svg.classList.remove('rotate-180'));
+
+            if (isHidden) {
+                answer.classList.remove('hidden');
+                icon.classList.add('rotate-180');
+            }
+        }
+
+        // Отправка формы и открытие диалога в Telegram с готовым текстом
+        document.getElementById('bookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const carModel = document.getElementById('carModel').value.trim();
+            const clientPhone = document.getElementById('clientPhone').value.trim();
+            const bookingComment = document.getElementById('bookingComment').value.trim();
+            const errorBox = document.getElementById('formError');
+
+            if (!carModel || !clientPhone) {
+                errorBox.classList.remove('hidden');
+                return;
+            }
+            errorBox.classList.add('hidden');
+
+            const service = servicesData[currentServiceKey];
+            const compound = compoundsData[currentCompoundKey];
+            const complexPrice = getServicePrice(currentServiceKey);
+            const selectedAddons = getSelectedAddons();
+            const total = getCalculatedTotal();
+
+            const addonsBlock = selectedAddons.length > 0
+                ? 'Доп. работы:\n' + selectedAddons.map(item => `• ${item.label} (+${item.price} р.)`).join('\n') + '\n'
+                : '';
+            const commentLine = bookingComment ? bookingComment : 'Не указан';
+
+            const messageText =
+`Здравствуйте! Заявка на антикор в Минске:
+Автомобиль: ${carModel}
+Комплекс: ${service.title} (${complexPrice} р.)
+Состав перед работой: ${compound.name}
+${addonsBlock}Итого ориентировочно: ${total} р.
+Телефон: ${clientPhone}
+Удобный день / комментарий: ${commentLine}`;
+
+            document.getElementById('formattedApplication').textContent = messageText;
+
+            const encodedText = encodeURIComponent(messageText);
+            const telegramUrl = `https://t.me/${TELEGRAM_TARGET}?text=${encodedText}`;
+            document.getElementById('telegramSendLink').href = telegramUrl;
+
+            document.getElementById('bookingForm').classList.add('hidden');
+            document.getElementById('bookingConfirmation').classList.remove('hidden');
+
+            window.open(telegramUrl, '_blank', 'noopener');
+        });
+
+        // Копирование текста заявки в буфер обмена
+        function copyBookingText() {
+            const text = document.getElementById('formattedApplication').textContent;
+            const textarea = document.createElement('textarea');
+            textarea.value = text;
+            textarea.style.position = 'fixed';
+            textarea.style.opacity = '0';
+            document.body.appendChild(textarea);
+            textarea.select();
+
+            try {
+                document.execCommand('copy');
+                const btnText = document.getElementById('copyBtnText');
+                btnText.textContent = 'Скопировано!';
+                setTimeout(() => {
+                    btnText.textContent = 'Скопировать текст заявки';
+                }, 2500);
+            } catch (err) {
+                console.error('Copy failed', err);
+            } finally {
+                document.body.removeChild(textarea);
+            }
+        }
+
+        function resetBookingForm() {
+            document.getElementById('bookingConfirmation').classList.add('hidden');
+            document.getElementById('bookingForm').classList.remove('hidden');
+            syncAddonCardsVisualState();
+        }
+    </script>
+</body>
+</html>
